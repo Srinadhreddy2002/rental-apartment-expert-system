@@ -1,0 +1,18 @@
+# Rental Apartment Expert System
+
+This project is a decision-support system that helps users select the most suitable rental apartment based on:
+- Budget
+- Commute time
+- Room type preference
+- Safety index
+- Required amenities
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn (MinMaxScaler for normalization)
+
+## How to Run the Project
+
+1. Create a virtual environment:
